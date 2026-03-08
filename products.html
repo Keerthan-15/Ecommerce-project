@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest | Products</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">ShopNest.</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html" class="active">All Products</a>
+        </div>
+    </nav>
+
+    <div class="shop-container">
+        <!-- Filters Sidebar -->
+        <aside class="sidebar">
+            <div class="filter-group">
+                <h3>Categories</h3>
+                <ul class="category-filters">
+                    <li><button class="filter-btn active" data-category="all">All</button></li>
+                    <li><button class="filter-btn" data-category="electronics">Electronics</button></li>
+                    <li><button class="filter-btn" data-category="clothing">Clothing</button></li>
+                    <li><button class="filter-btn" data-category="accessories">Accessories</button></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Price Range</h3>
+                <div class="price-slider">
+                    <input type="range" id="price-range" min="0" max="3000" value="3000" step="50">
+                    <div class="price-labels">
+                        <span>$0</span>
+                        <span id="price-value">$3000</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Product Grid -->
+        <main class="products-main">
+             <div class="shop-header">
+                <h2 id="category-title">All Products</h2>
+                <span id="product-count">0 Results</span>
+             </div>
+             <div id="product-list" class="product-grid"></div>
+        </main>
+    </div>
+
+    <!-- Data script must load before logic script -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
